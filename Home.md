@@ -1,3 +1,3 @@
-Dette er starten på noget stort { noget stort
+Dette er starten på noget stort { sout("noget stort")
 
 }

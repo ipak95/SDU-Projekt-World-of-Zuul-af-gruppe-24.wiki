@@ -1,1 +1,3 @@
-Welcome to the SDU-Projekt-World-of-Zuul-af-gruppe-24 wiki!
+Dette er starten på noget stort { noget stort
+
+}

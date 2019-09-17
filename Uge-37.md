@@ -44,7 +44,7 @@ Alt om uge 37
 
 * * * Diskussion om samarbejdsaftalen og arbejdsmoral 
 
-**Til næste møde **
+**Til næste møde**
 
 * Udkast til samarbejdsaftale og vejlederaftale 
 

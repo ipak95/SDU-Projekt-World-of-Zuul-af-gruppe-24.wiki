@@ -1,5 +1,5 @@
-Alt om uge 38
-Referat for d. 17/09-19
+**Alt om uge 38**
+**Referat for d. 17/09-19**
 
 -	Git skal være samlingspunkt for alt, helst i form af tekst i wiki eller links til det gældende Office dokument.
 -	Punkterne til næste møde skal være lidt tydeligere, og to-do for næste møde skal mindst indeholde de punkter vi skal nå at komme over

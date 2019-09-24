@@ -31,6 +31,6 @@
 ## Til næste gang 
 
 * Læs op på de 6 verdensmål vi har valgt 
-* Brainstorm hjemme og kom med mindst én idé pr. Verdensmål 
-
- 
+* Brainstorm hjemme og kom med mindst én idé pr. verdensmål
+* Eventuellle forslag til mulige problemformuleringer
+* Læse og forstå dokumentet ‘02 problemanalysefasen’ 

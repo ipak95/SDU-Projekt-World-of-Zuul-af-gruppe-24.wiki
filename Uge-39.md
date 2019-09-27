@@ -28,9 +28,10 @@
   * Midtvejsevalueringen 
     * Hvad der skal foregå 
 
-## Til næste gang 
+**Samtale d. 27.09**
+* Vi fik snakket om de 6 verdensmål vi havde udvalgt, og lagt os fast på verdensmål 7 - Bæredygtig Energi.
 
-* Læs op på de 6 verdensmål vi har valgt 
-* Brainstorm hjemme og kom med mindst én idé pr. verdensmål
-* Eventuellle forslag til mulige problemformuleringer
+## Til næste gang 
 * Læse og forstå dokumentet ‘02 problemanalysefasen’ 
+* Tænk over hv-spørgsmål angående verdensmålet
+* Forslag til mulige problemformuleringer

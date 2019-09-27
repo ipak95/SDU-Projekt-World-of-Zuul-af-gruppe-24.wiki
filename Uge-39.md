@@ -1,4 +1,4 @@
-# Referat fra den 24.09.2019
+**Referat fra den 24.09.2019**
 * Gennemgang af de 17 verdensmål
   * Vi valgte 6 mulige verdensmål vi vil arbejder videre med (6, 7, 12, 13, 14 og 15)
   * Kort idégeneringsfase, hvor vi havde fokus på hvordan spillet kunne laves

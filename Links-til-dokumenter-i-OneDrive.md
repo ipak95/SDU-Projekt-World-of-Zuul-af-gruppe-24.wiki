@@ -4,5 +4,6 @@ https://syddanskuni-my.sharepoint.com/:w:/g/personal/sebni19_student_sdu_dk/EV5g
 
 **Logbog**
 
-https://syddanskuni-my.sharepoint.com/:w:/r/personal/krust19_student_sdu_dk/_layouts/15/Doc.aspx?sourcedoc=%7BFC17F280-173C-4840-BD53-E283B621DF40%7D&file=Gruppelog.docx&action=default&mobileredirect=true
+https://syddanskuni-my.sharepoint.com/:w:/g/personal/krust19_student_sdu_dk/EYDyF_w8F0BIvVPig7Yh30ABzqUdD8BG7LPCisrQN4hFSQ?e=S2EEcq
+
 

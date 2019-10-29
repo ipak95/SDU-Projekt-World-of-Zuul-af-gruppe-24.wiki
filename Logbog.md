@@ -1,4 +1,4 @@
-[Uge 37](https://syddanskuni-my.sharepoint.com/:w:/r/personal/krust19_student_sdu_dk/Documents/Projektgruppe%2024/Gruppelog/Uge%2037.docx?d=waaeae61b0a354a1c9617a31984ce9301&csf=1&e=2mYGkB)
+[Uge 37](https://syddanskuni-my.sharepoint.com/:w:/g/personal/krust19_student_sdu_dk/ERvm6qo1ChxKlhejGYTOkwEB__4wYCHaZXC0bBcQ5gnPnA?e=RkARat)
 
 [Uge 38](https://syddanskuni-my.sharepoint.com/:w:/r/personal/krust19_student_sdu_dk/Documents/Projektgruppe%2024/Gruppelog/Uge%2038.docx?d=w704f444a1d284f0ea02f2bc81b810ffb&csf=1&e=CQiJJr)
 

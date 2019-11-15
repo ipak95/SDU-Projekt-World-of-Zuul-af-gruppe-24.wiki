@@ -13,3 +13,5 @@
 [Uge 44](https://syddanskuni-my.sharepoint.com/:w:/g/personal/krust19_student_sdu_dk/EamEg5M2EfxGhg0A1oJpaCkBv9j2-x0VGbtIKgzN9RJlcA?e=affCYb)
 
 [Uge 45](https://syddanskuni-my.sharepoint.com/:w:/g/personal/krust19_student_sdu_dk/EYefRLQmbaZDttt57gRdzG0Bs0-pPW8AOv9g5ka1qmvbGg?e=NXH4kd)
+
+[Uge 46](https://syddanskuni-my.sharepoint.com/:w:/g/personal/krust19_student_sdu_dk/EWiJ9IhlRL1FssDVxQWlEG0BjJLrUB-ikk50MKRyqMIRxw?e=r9FcZn)

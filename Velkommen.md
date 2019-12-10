@@ -1,0 +1,1 @@
+Denne wiki tilhører projektgruppe 24, og indeholder gruppeloggen.
